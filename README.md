@@ -60,6 +60,7 @@ The Databricks dashboard contains two charts:
 
 - Average Calories Burned by Workout Type.
 - Gym Attendance by Membership Type.
+- https://dbc-09db08d4-9d19.cloud.databricks.com/dashboardsv3/01f1f12bdbbd15409fb7941ad4ba349e/published?o=7474649332481011
 
 It includes filters for workout type, gender, and membership type.
 
