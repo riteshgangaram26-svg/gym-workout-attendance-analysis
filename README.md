@@ -71,3 +71,11 @@ This project demonstrates a data analytics workflow using Databricks, from CSV i
 ## 11. Limitations
 
 The dataset contains 2,600 records. The results describe this dataset and should not automatically be interpreted as real-world gym behaviour.
+
+## Dashboard Screenshots
+
+### Average Calories Burned by Workout Type
+![Average Calories](Average%20Calories%20Burned%20by%20Workout%20Type.png)
+
+### Gym Attendance by Membership Type
+![Gym Attendance](Gym%20Attendance%20by%20Membership%20Type.png)
